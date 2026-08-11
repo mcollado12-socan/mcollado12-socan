@@ -1,74 +1,29 @@
 # Marcos Collado
 
-## Aspiring Security Operations Center (SOC) Analyst
+## Identity & Access Management | Application Support | Cybersecurity
 
-CompTIA Security+ | Microsoft Certified: Security Operations Analyst Associate (SC-200)
+CompTIA Security+ (SY0-701) | Microsoft Certified: Security Operations Analyst Associate (SC-200)
 
 ---
 
 ## About Me
 
-I'm an aspiring SOC Analyst transitioning into cybersecurity after many years in enterprise customer support.
+I'm transitioning into Identity & Access Management and Application Support after 25+ years in enterprise IT, including deep experience in Active Directory, Microsoft Entra ID, and end-user/technical support.
 
-I enjoy investigating security alerts, analyzing authentication activity, working with SIEM platforms, and continuously improving my technical skills through hands-on labs and self-directed learning.
+I focus on identity governance, access provisioning, authentication troubleshooting, and application support - backed by hands-on labs in SIEM platforms, KQL, and IAM tooling (Entra ID, Okta, SailPoint in progress).
 
 ---
 
 ## Certifications
-
-- ✅ CompTIA Security+ (SY0-701)
-- ✅ Microsoft Certified: Security Operations Analyst Associate (SC-200)
-
+- [x] CompTIA Security+ (SY0-701)
+- [x] Microsoft Certified: Security Operations Analyst Associate (SC-200)
 
 ---
 
 ## Technical Skills
-
-- Microsoft Sentinel
-- Microsoft Defender XDR
-- Microsoft Defender for Endpoint
-- Splunk
-- CrowdStrike Falcon
+- Microsoft Entra ID / Active Directory
+- IAM concepts: MFA, SSO, RBAC, user provisioning
+- ServiceNow, Microsoft 365
+- Microsoft Sentinel, Defender XDR
+- Splunk, CrowdStrike Falcon
 - Kusto Query Language (KQL)
-- Security Monitoring
-- Incident Response
-- Threat Hunting
-- Windows Event Logs
-- MITRE ATT&CK
-- Active Directory
-- VPN Troubleshooting
-- ServiceNow
-- Jira
-
----
-
-## Current Projects
-
-I'm currently building a public cybersecurity portfolio.
-
-Upcoming investigation write-ups include:
-
-- Microsoft Sentinel Brute Force Investigation
-- Microsoft Defender XDR Phishing Investigation
-- Splunk Authentication Log Analysis
-- Impossible Travel Investigation
-- Password Spray Investigation
-
----
-
-## Currently Learning
-
-- Linux
-- Python
-- PowerShell
-- Threat Hunting
-- Microsoft Defender XDR
-- Advanced Microsoft Sentinel
-- Vulnerability Management
-
----
-
-## Connect With Me
-
-- LinkedIn:
-  https://www.linkedin.com/in/marcos-collado-38057921
